@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Desktop Secondary Display
+Comment=Fullscreen TigerVNC viewer for the desktop extended display
+Exec=@HOME@/.config/tigervnc/laptop-viewer.sh
+Terminal=false
+Hidden=false
+X-GNOME-Autostart-enabled=true
